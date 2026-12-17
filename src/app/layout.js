@@ -12,7 +12,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Vanilla Saffron Imports",
+  icons: {"icon":"/vanillasafron.ico"},
+
+  title: "vanillasafron",
   description: "High-quality Vanilla and Saffron Imports",
 };
 

@@ -33,7 +33,7 @@ const faqsData = [
   {
     id: 4,
     question: "I don't want to order online. Is there other way to place an order?",
-    answer: "Our online ordering system is secure. However, if you feel more comfortable, you can print the order form and fax it with your credit card or mail it in with your credit card, check or money order. You can also phone in your order at (415) 648-8990. No COD's."
+    answer: "Our online ordering system is secure. However, if you feel more comfortable, you can print the order form and fax it with your credit card or mail it in with your credit card, check or money order. You can also phone in your order at 12345678. No COD's."
   },
   {
     id: 5,
@@ -221,11 +221,11 @@ export default function FAQsPage() {
             </p>
             <div className="flex justify-center gap-4 flex-wrap">
               <a
-                href="tel:4156488990"
+                href="tel:12345678"
                 className="px-6 py-3 rounded-full font-semibold transition-all duration-300 hover:scale-105"
                 style={{ backgroundColor: PRIMARY_COLOR, color: "white" }}
               >
-                Call Us: (415) 648-8990
+                Call Us: 12345678
               </a>
               <a
                 href="/contact"

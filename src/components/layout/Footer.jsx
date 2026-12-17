@@ -14,8 +14,8 @@ import {
 
 export default function Footer() {
   const [contactInfo, setContactInfo] = useState({
-    email: 'info@vanillasaffronimports.com',
-    phone: '+1 (415) 555-0199',
+    email: 'vanillasafron@info.com',
+    phone: '12345678',
     address: 'San Francisco, California, USA'
   });
 
@@ -25,8 +25,8 @@ export default function Footer() {
       .then(data => {
         if (data.settings) {
           setContactInfo({
-            email: data.settings.contactEmail || 'info@vanillasaffronimports.com',
-            phone: data.settings.contactPhone || '+1 (415) 555-0199',
+            email: data.settings.contactEmail || 'vanillasafron@info.com',
+            phone: data.settings.contactPhone || '12345678',
             address: data.settings.contactAddress || 'San Francisco, California, USA'
           });
         }
