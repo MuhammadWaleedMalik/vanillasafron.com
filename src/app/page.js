@@ -161,7 +161,7 @@ export default function HomePage() {
                 {ourStoryData.paragraph}
               </p>
               <Link
-                href="/about"
+                href="/about-us"
                 className="inline-block mt-10 px-8 py-3 rounded-full font-semibold text-base transition-all duration-300 hover:scale-105"
                 style={{ backgroundColor: PRIMARY_COLOR, color: "white" }}
               >
