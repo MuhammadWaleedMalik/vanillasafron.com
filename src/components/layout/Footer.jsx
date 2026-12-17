@@ -14,7 +14,7 @@ import {
 
 export default function Footer() {
   const [contactInfo, setContactInfo] = useState({
-    email: 'vanillasafron@info.com',
+    email: 'contact@vanillasafron.invalid',
     phone: '12345678',
     address: 'San Francisco, California, USA'
   });
@@ -25,7 +25,7 @@ export default function Footer() {
       .then(data => {
         if (data.settings) {
           setContactInfo({
-            email: data.settings.contactEmail || 'vanillasafron@info.com',
+            email: data.settings.contactEmail || 'contact@vanillasafron.invalid',
             phone: data.settings.contactPhone || '12345678',
             address: data.settings.contactAddress || 'San Francisco, California, USA'
           });
