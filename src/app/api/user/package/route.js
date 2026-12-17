@@ -25,15 +25,13 @@ export async function POST(req) {
 
     await dbConnect();
     const body = await req.json();
-    const { plan, cardDetails } = body;
+    const { plan } = body;
 
     if (!['basic', 'standard', 'premium'].includes(plan)) {
       return NextResponse.json({ error: 'Invalid plan selected' }, { status: 400 });
     }
 
-    if (!cardDetails || !cardDetails.cardNumber || !cardDetails.cardExpiry || !cardDetails.cardCVC || !cardDetails.cardHolderName) {
-      return NextResponse.json({ error: 'All card credentials are required' }, { status: 400 });
-    }
+    
 
     const user = await User.findById(decoded.userId);
     if (!user) {
@@ -42,12 +40,7 @@ export async function POST(req) {
 
     user.package = plan;
     user.packageStatus = 'active';
-    user.cardDetails = {
-      cardNumber: cardDetails.cardNumber.replace(/\s+/g, ''),
-      cardExpiry: cardDetails.cardExpiry,
-      cardCVC: cardDetails.cardCVC,
-      cardHolderName: cardDetails.cardHolderName,
-    };
+    
 
     await user.save();
 
