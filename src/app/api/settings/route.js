@@ -11,8 +11,8 @@ export async function GET() {
     let settings = await Settings.findOne();
     if (!settings) {
       settings = new Settings({
-        contactEmail: 'info@vanillasaffronimports.com',
-        contactPhone: '+1 (415) 555-0199',
+        contactEmail: 'contact@vanillasafron.invalid',
+        contactPhone: '12345678',
         contactAddress: 'San Francisco, California, USA',
       });
       await settings.save();

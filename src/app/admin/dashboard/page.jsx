@@ -304,7 +304,7 @@ export default function AdminDashboard() {
                   disabled={settingsSaving}
                   className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 transition-shadow disabled:opacity-50 text-sm"
                   style={{ focusRing: "#8B4513" }}
-                  placeholder="info@vanillasaffronimports.com"
+                  placeholder="contact@vanillasafron.invalid"
                 />
               </div>
 
@@ -318,7 +318,7 @@ export default function AdminDashboard() {
                   disabled={settingsSaving}
                   className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 transition-shadow disabled:opacity-50 text-sm"
                   style={{ focusRing: "#8B4513" }}
-                  placeholder="+1 (415) 555-0199"
+                  placeholder="12345678"
                 />
               </div>
 

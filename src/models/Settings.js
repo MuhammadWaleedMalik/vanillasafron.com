@@ -4,11 +4,11 @@ const SettingsSchema = new mongoose.Schema(
   {
     contactEmail: {
       type: String,
-      default: 'info@vanillasaffronimports.com',
+      default: 'contact@vanillasafron.invalid',
     },
     contactPhone: {
       type: String,
-      default: '+1 (415) 555-0199',
+      default: '12345678',
     },
     contactAddress: {
       type: String,
