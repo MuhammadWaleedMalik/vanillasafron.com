@@ -28,6 +28,8 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen flex flex-col`}>
+        <div data-domain-logo={true} style={{padding:"8px clamp(12px, 4vw, 56px)",borderBottom:"1px solid #d9dde3",background:"#fbfcfd",color:"#161d25"}}><a href="/" aria-label="vanillasafron.com home" style={{display:"inline-flex",alignItems:"center",gap:8,color:"inherit",fontWeight:700,textDecoration:"none"}}><img src="/vanillasafron.ico" alt="" width="32" height="32" style={{objectFit:"contain"}} />vanillasafron.com</a></div>
+        
         <NotificationProvider>
           <AuthProvider>
             <CartProvider>
